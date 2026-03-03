@@ -82,6 +82,7 @@ tests_SOURCES = aclorch_ut.cpp \
                 $(top_srcdir)/lib/subintf.cpp \
                 $(top_srcdir)/lib/recorder.cpp \
                 $(top_srcdir)/orchagent/orchdaemon.cpp \
+                $(top_srcdir)/orchagent/l2mcorch.cpp \
                 $(top_srcdir)/orchagent/orch.cpp \
                 $(top_srcdir)/orchagent/notifications.cpp \
                 $(top_srcdir)/orchagent/routeorch.cpp \

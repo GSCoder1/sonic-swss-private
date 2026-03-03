@@ -58,6 +58,7 @@
 #include "dash/dashhaorch.h"
 #include "dash/dashmeterorch.h"
 #include <sairedis.h>
+#include "l2mcorch.h"
 
 using namespace swss;
 
